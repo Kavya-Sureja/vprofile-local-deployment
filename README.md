@@ -4,7 +4,7 @@ VProfile - Local Multi-Tier Application Deployment
 
 This project involves setting up and running the VProfile Java web application in a local multi-tier environment using Vagrant and VirtualBox.
 
-The application is deployed across five Linux virtual machines, with each machine handling a different service.
+The main focus was to configure the infrastructure, deploy the application, and understand how different services communicate with each other across five Linux virtual machines.
 
 2. Environment Setup
 
