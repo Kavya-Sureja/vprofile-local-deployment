@@ -63,5 +63,3 @@ The application follows a multi-tier architecture.
 6. Project Objective
 
 The main objective was to understand how a multi-tier Java application works and how its different components communicate with each other in a distributed environment.
-
-The main objective was to understand how a multi-tier Java application works and how its different components communicate with each other in a distributed environment.
